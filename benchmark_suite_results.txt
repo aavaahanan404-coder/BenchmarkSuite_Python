@@ -1,0 +1,17 @@
+Method: A* Pathfinding, N: 200, Cores: 20, Time: 0.8146s
+Method: Fibonacci, N: 50000, Cores: 20, Time: 1.0776s
+Method: Game of Life, N: 500, Cores: 20, Time: 0.8938s
+Method: Game of Life, N: 500, Cores: 3, Time: 0.6235s
+Method: Game of Life, N: 500, Cores: 1, Time: 8.3229s
+Method: Image Conv, N: 500, Cores: 1, Time: 8.3237s
+Method: Image Conv, N: 500, Cores: 20, Time: 0.8994s
+Method: RSA KeyGen, N: 1000, Cores: 20, Time: 0.8728s
+Method: SHA256 Hash, N: 50000, Cores: 20, Time: 0.9231s
+Method: Sudoku Solver, N: 1000, Cores: 1, Time: 17.5696s
+Method: Sudoku Solver, N: 1000, Cores: 20, Time: 2.9405s
+Method: Image Conv, N: 500, Cores: 20, Time: 0.8835s
+Method: RSA KeyGen, N: 1000, Cores: 20, Time: 0.9160s
+Method: Sudoku Solver, N: 1000, Cores: 20, Time: 2.9751s
+Method: Fibonacci, N: 50000, Cores: 20, Time: 1.1270s
+Method: A* Pathfinding, N: 200, Cores: 20, Time: 0.8693s
+Method: Prime Numbers, N: 50000, Cores: 20, Time: 0.9621s
